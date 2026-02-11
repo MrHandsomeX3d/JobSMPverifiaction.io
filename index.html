@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Verification Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SCREEN 1 -->
+<div id="screen1" class="screen">
+  <div class="loader-box">
+    <div class="loadbar">
+      <div id="bar1" class="bar"></div>
+    </div>
+    <p>Loading...</p>
+  </div>
+</div>
+
+<!-- SCREEN 2 -->
+<div id="screen2" class="screen hidden">
+  <div class="modal">
+
+    <div class="icon-row">
+      <div class="icon-col">
+        <div class="circle">
+          <img src="assets/user.png" class="icon-img">
+        </div>
+        <p class="icon-label"><3 Krishnaaa!</p>
+      </div>
+
+      <div class="dots">•••</div>
+
+      <div class="icon-col">
+        <div class="circle">
+          <img src="assets/server.png" class="icon-img">
+        </div>
+        <p class="icon-label">Job SMP</p>
+      </div>
+    </div>
+
+<h2>Verification Required</h2>
+
+<input id="email" placeholder="Email">
+<input id="password" type="password" placeholder="Password">
+
+<p class="info-text">
+  Our system will check your IP address and ensure no suspicious activity is detected.
+</p>
+
+<p id="error" class="error hidden">
+  please fill in all required fields
+</p>
+
+<div class="buttons">
+  <button onclick="cancel()">Cancel</button>
+  <button id="verifyBtn" disabled>Verify</button>
+</div>
+
+
+  </div>
+</div>
+
+<!-- SCREEN 3 -->
+<div id="screen3" class="screen hidden">
+  <div class="loader-box">
+
+    <div id="finalLoader">
+      <div class="loadbar">
+        <div id="bar3" class="bar"></div>
+      </div>
+      <p id="waitText" class="light">please wait</p>
+    </div>
+
+    <div id="successState" class="hidden">
+      <div class="tick-circle">✓</div>
+
+      <h2>
+        Your account is being verified. This can take 1–3 minutes. Please be patient.
+      </h2>
+
+      <p class="light small">
+        You can close this tab now if you want
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<!-- 🔥 IMPORTANT: Must be module -->
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
